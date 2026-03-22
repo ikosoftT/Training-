@@ -1,0 +1,51 @@
+Day: 14
+
+Exercise 1: Reverse String
+Requirement: Reverse a string of characters.
+Input: A string S
+Output: Reversed string
+Example:
+Input:
+hello
+Output:
+olleh
+
+Exercise 2: String Length
+Requirement: Compute length of a string without using strlen().
+Input: A string S
+Output: Length
+Example:
+Input:
+program
+Output:
+7
+
+Exercise 3: Count Vowels in String
+Requirement: Count vowels (a,e,i,o,u) in a string.
+Input: String S
+Output: Count
+Example:
+Input:
+education
+Output:
+5
+
+Exercise 4: Count Consonants
+Requirement: Count consonants in a string.
+Input: String S
+Output: Count
+Example:
+Input:
+education
+Output:
+5
+
+Exercise 5: Count Digits in String
+Requirement: Count digits in a string.
+Input: String S
+Output: Count
+Example:
+Input:
+abc123
+Output:
+3
